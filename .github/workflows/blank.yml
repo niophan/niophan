@@ -20,7 +20,7 @@ jobs:
 
       # Generate snake SVG(s)
       - name: Generate snake SVG
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         id: snake
         with:
           github_user_name: niophan
